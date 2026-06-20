@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>HENNGE GIP — Eligibility for Indian Applicants</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --paper:#F2F0EA;
+    --ink:#181A1E;
+    --muted:#5B5F66;
+    --rule:#D8D4C8;
+    --indigo:#28346E;
+    --indigo-soft:#EEF0F8;
+    --seal:#B23A2E;
+    --seal-soft:#F7E9E6;
+    --card:#FAF9F5;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    max-width:740px;
+    margin:0 auto;
+    padding:64px 28px 100px;
+  }
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px;
+    font-weight:700;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--indigo);
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:18px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;height:1px;
+    background:var(--indigo);
+    display:inline-block;
+  }
+  h1{
+    font-family:'Source Serif 4',serif;
+    font-weight:700;
+    font-size:42px;
+    line-height:1.15;
+    letter-spacing:-0.01em;
+    margin:0 0 14px;
+  }
+  .subhead{
+    font-size:18px;
+    color:var(--muted);
+    line-height:1.6;
+    max-width:540px;
+    margin:0 0 40px;
+  }
+
+  /* Verdict / stamp block */
+  .verdict{
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:28px;
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-radius:4px;
+    padding:28px 32px;
+    margin-bottom:52px;
+  }
+  .stamp{
+    flex-shrink:0;
+    width:92px;height:92px;
+    border-radius:50%;
+    border:3px solid var(--seal);
+    color:var(--seal);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    transform:rotate(-9deg);
+    font-family:'JetBrains Mono',monospace;
+    font-weight:700;
+    font-size:13px;
+    letter-spacing:0.04em;
+    line-height:1.25;
+    background:var(--seal-soft);
+  }
+  .verdict-text .label{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;
+    font-weight:700;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--seal);
+    margin-bottom:6px;
+  }
+  .verdict-text p{
+    margin:0;
+    font-size:17px;
+    line-height:1.55;
+    color:var(--ink);
+  }
+  .verdict-text p strong{font-weight:700;}
+
+  section{margin-bottom:48px;}
+  h2{
+    font-family:'Source Serif 4',serif;
+    font-size:24px;
+    font-weight:600;
+    margin:0 0 18px;
+    padding-bottom:14px;
+    border-bottom:1px solid var(--rule);
+  }
+  p.lede{
+    font-size:16px;
+    line-height:1.7;
+    color:var(--muted);
+    margin:0 0 18px;
+  }
+
+  .check-list{list-style:none;margin:0;padding:0;}
+  .check-list li{
+    display:flex;
+    gap:12px;
+    padding:11px 0;
+    border-bottom:1px solid var(--rule);
+    font-size:15.5px;
+    line-height:1.55;
+  }
+  .check-list li:last-child{border-bottom:none;}
+  .check-list .mark{
+    flex-shrink:0;
+    width:18px;height:18px;
+    margin-top:2px;
+    border-radius:50%;
+    background:var(--indigo);
+    color:#fff;
+    font-size:11px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'JetBrains Mono',monospace;
+  }
+
+  .bonus-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+  }
+  .bonus-grid .item{
+    background:var(--indigo-soft);
+    border-radius:4px;
+    padding:13px 16px;
+    font-size:14.5px;
+    line-height:1.45;
+    color:var(--ink);
+  }
+  .bonus-note{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    color:var(--muted);
+    margin-top:12px;
+    letter-spacing:0.02em;
+  }
+
+  /* Logistics table */
+  .fact-row{
+    display:flex;
+    justify-content:space-between;
+    gap:24px;
+    padding:13px 0;
+    border-bottom:1px solid var(--rule);
+    font-size:15px;
+  }
+  .fact-row:last-child{border-bottom:none;}
+  .fact-row .k{
+    color:var(--muted);
+    flex-shrink:0;
+    width:170px;
+  }
+  .fact-row .v{
+    text-align:right;
+    font-weight:500;
+  }
+
+  /* Process steps */
+  .steps{
+    position:relative;
+    padding-left:34px;
+  }
+  .steps::before{
+    content:"";
+    position:absolute;
+    left:9px; top:6px; bottom:6px;
+    width:1px;
+    background:var(--rule);
+  }
+  .step{
+    position:relative;
+    padding-bottom:26px;
+  }
+  .step:last-child{padding-bottom:0;}
+  .step::before{
+    content:"";
+    position:absolute;
+    left:-34px; top:3px;
+    width:19px;height:19px;
+    border-radius:50%;
+    background:var(--paper);
+    border:2px solid var(--indigo);
+  }
+  .step .t{
+    font-weight:600;
+    font-size:15.5px;
+    margin-bottom:3px;
+  }
+  .step .d{
+    font-size:14.5px;
+    color:var(--muted);
+    line-height:1.55;
+  }
+
+  .note-card{
+    background:var(--card);
+    border-left:3px solid var(--seal);
+    border-radius:0 4px 4px 0;
+    padding:16px 20px;
+    margin-bottom:12px;
+    font-size:14.5px;
+    line-height:1.6;
+  }
+  .note-card strong{font-weight:700;}
+
+  footer{
+    margin-top:60px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    color:var(--muted);
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+  footer a{color:var(--indigo);text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+
+  @media (max-width:560px){
+    .page{padding:44px 20px 70px;}
+    h1{font-size:32px;}
+    .verdict{flex-direction:column;align-items:flex-start;}
+    .bonus-grid{grid-template-columns:1fr;}
+    .fact-row{flex-direction:column;gap:2px;}
+    .fact-row .v{text-align:left;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="eyebrow">GIP Reference — June 2026</div>
+  <h1>Is HENNGE's Global Internship Program open to Indian applicants?</h1>
+  <p class="subhead">Quick reference on the Tokyo-based engineering internship, pulled from HENNGE's official career site.</p>
+
+  <div class="verdict">
+    <div class="stamp">ELIGIBLE</div>
+    <div class="verdict-text">
+      <div class="label">Verdict</div>
+      <p><strong>Yes</strong> — open to applicants from India. The program is explicitly global and English-speaking, with no nationality restriction and <strong>no Japanese required</strong>. The only requirements are academic stage, skills, and English fluency.</p>
+    </div>
+  </div>
+
+  <section>
+    <h2>What it is</h2>
+    <p class="lede">HENNGE's Global Internship Program (GIP) is an on-site software engineering training program at HENNGE's HQ in Tokyo. You pick one of two pathways when registering — <strong>Full-Stack</strong> (Python/Go + React/Vue, with a DevOps project) or <strong>Front-End</strong> (TypeScript with React/Vue). The focus is structured learning with a dedicated mentor, not production work.</p>
+  </section>
+
+  <section>
+    <h2>Who can apply — essential</h2>
+    <ul class="check-list">
+      <li><span class="mark">✓</span> Third-year undergraduate or higher (Master's/PhD included) — recent graduates welcome too</li>
+      <li><span class="mark">✓</span> Pursuing or holding a CS-related degree, or equivalent bootcamp/internship experience</li>
+      <li><span class="mark">✓</span> Fluent English (Japanese not required)</li>
+      <li><span class="mark">✓</span> Proficient in Python, Go, or React/Vue in TypeScript</li>
+      <li><span class="mark">✓</span> Comfortable in Linux / macOS / Unix-like environments</li>
+      <li><span class="mark">✓</span> Genuine interest in open source or tech community activity</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Bonus — meet at least 3</h2>
+    <div class="bonus-grid">
+      <div class="item">Cloud experience, especially AWS</div>
+      <div class="item">Full-stack web app development</div>
+      <div class="item">Distributed systems knowledge</div>
+      <div class="item">DevOps / CI/CD / Infra-as-Code</div>
+      <div class="item">Container tech (Docker)</div>
+      <div class="item">UI/UX or testing experience (Front-End track)</div>
+    </div>
+    <div class="bonus-note">Bonus criteria vary slightly by pathway — see official listing for the exact split.</div>
+  </section>
+
+  <section>
+    <h2>Logistics, since you'd be relocating from India</h2>
+    <div class="fact-row"><span class="k">Location</span><span class="v">On-site, HENNGE HQ — Tokyo</span></div>
+    <div class="fact-row"><span class="k">Duration</span><span class="v">4–6 weeks</span></div>
+    <div class="fact-row"><span class="k">Hours</span><span class="v">Mon–Fri, 10:00–19:00 JST</span></div>
+    <div class="fact-row"><span class="k">Pay</span><span class="v">Unpaid + monthly subsidy</span></div>
+    <div class="fact-row"><span class="k">Flights</span><span class="v">Round-trip airfare covered</span></div>
+    <div class="fact-row"><span class="k">Visa</span><span class="v">Pre-arrival support & guidance provided</span></div>
+    <div class="fact-row"><span class="k">Insurance</span><span class="v">Medical insurance included (non-Japan residents)</span></div>
+    <div class="fact-row"><span class="k">Phone</span><span class="v">Japanese SIM with data provided</span></div>
+  </section>
+
+  <section>
+    <h2>How the process works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="t">1. Register &amp; verify email</div>
+        <div class="d">Sign up at challenge.hennge.com and choose your pathway.</div>
+      </div>
+      <div class="step">
+        <div class="t">2. Coding challenge</div>
+        <div class="d">No time limit — solving speed isn't scored. Take your time.</div>
+      </div>
+      <div class="step">
+        <div class="t">3. Submit CV + cover letter</div>
+        <div class="d">Application counts as complete only after docs + batch preference are submitted.</div>
+      </div>
+      <div class="step">
+        <div class="t">4. HR interview</div>
+        <div class="d">Given to applicants who pass the coding challenge.</div>
+      </div>
+      <div class="step">
+        <div class="t">5. Technical interview</div>
+        <div class="d">Final stage before an offer.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Worth knowing before you apply</h2>
+    <div class="note-card"><strong>First-come, first-served.</strong> Batches have limited slots and close once filled — apply as soon as your preferred batch opens.</div>
+    <div class="note-card"><strong>One email = one attempt</strong> on the coding challenge. If you've tried before, use a fresh address or a <code>+1</code> Gmail alias.</div>
+    <div class="note-card"><strong>Applying to both pathways?</strong> You can, but each needs a separate application with a different email.</div>
+  </section>
+
+  <footer>
+    <span>Source: recruit.hennge.com/en/gip · challenge.hennge.com</span>
+    <span>Compiled for reference — verify current batch dates on HENNGE's site before applying</span>
+  </footer>
+
+</div>
+</body>
+</html>
